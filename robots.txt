@@ -1,0 +1,4 @@
+User-agent: *
+Allow: /
+
+Sitemap: https://mueeznarejo.github.io/sitemap.xml
